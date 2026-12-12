@@ -42,6 +42,14 @@ the synthesized music and sound effects, and the engine.
   - Music-synced pulses, particles, trails, shake and transitions.
   - Animated backgrounds.
 
+## Installing
+
+A prebuilt, signed APK is at `release/PulseVector.apk`. It needs Android 5.0 (API 21) or newer.
+
+1. Copy it to your phone.
+2. Allow "install unknown apps" for your file manager.
+3. Open the APK to install it, or run `adb install -r release/PulseVector.apk`.
+
 ## Building the APK
 
 ### Android Studio / Gradle

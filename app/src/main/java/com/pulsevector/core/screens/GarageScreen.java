@@ -125,6 +125,8 @@ public final class GarageScreen extends Screen {
                 }
             }
         }
+        ui.text("Setting the " + (colorSlot == 0 ? "PRIMARY" : "SECONDARY") + " colour - earn stars to unlock more",
+                pal + 220, cy0 + 2 * (csz + 16) + 32, 20, Ui.DIM, Font.LEFT);
         if (ui.button("swap", pal, cy0 + 2 * (csz + 16) + 14, 200, 60, "Swap", null, Ui.ACCENT2)) {
             int a = p.color1Index(), b = p.color2Index();
             g.save.setI("color1", b);

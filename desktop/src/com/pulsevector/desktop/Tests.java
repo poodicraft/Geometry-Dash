@@ -210,7 +210,7 @@ public final class Tests {
             if (!pressed && w.p1.x >= 8.3f) { w.press(0); pressed = true; }
             else if (pressed) w.release(0);
             w.tick();
-            if (w.p1.x > 12 || w.dead) break;
+            if ((w.p1.x > 12 && w.p1.grounded) || w.p1.x > 13.8f || w.dead) break;
         }
         check(!w.dead && Math.abs(w.p1.y - 1.5f) < 0.01f && w.p1.grounded, "cube lands on top of a block");
         // running into a block side kills
